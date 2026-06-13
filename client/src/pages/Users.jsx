@@ -207,15 +207,16 @@ export default function Users() {
                       <td className="px-5 py-4 text-slate-600">{formatDate(user.created_at)}</td>
                       <td className="px-5 py-4">
                         <div className="flex justify-end gap-2">
-                          <button type="button" className="icon-btn" onClick={() => startEdit(user)} title="Edit user" aria-label={`Edit ${user.name}`}>
+                          <button type="button" className="icon-btn" onClick={() => startEdit(user)} title="Edit User" aria-label={`Edit ${user.name}`} data-tooltip="Edit User">
                             <Edit className="h-4 w-4" aria-hidden="true" />
                           </button>
                           <button
                             type="button"
                             className="icon-btn"
                             onClick={() => setDeleteTarget(user)}
-                            title="Delete user"
+                            title="Delete User"
                             aria-label={`Delete ${user.name}`}
+                            data-tooltip="Delete User"
                             disabled={Number(user.id) === Number(currentUser.id)}
                           >
                             <Trash2 className="h-4 w-4" aria-hidden="true" />

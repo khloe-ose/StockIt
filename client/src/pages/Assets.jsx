@@ -219,7 +219,7 @@ export default function Assets() {
                         </td>
                         <td className="px-5 py-4">
                           <div className="flex justify-end gap-2">
-                            <Link className="icon-btn" to={`/assets/${asset.id}`} title="View asset details" aria-label={`View ${asset.asset_name}`}>
+                            <Link className="icon-btn" to={`/assets/${asset.id}`} title="View Asset Details" aria-label={`View ${asset.asset_name}`} data-tooltip="View Asset Details">
                               <Eye className="h-4 w-4" aria-hidden="true" />
                             </Link>
                             {!canManage && asset.status === 'Available' && asset.quantity > 0 ? (
@@ -229,10 +229,10 @@ export default function Assets() {
                             ) : null}
                             {canManage ? (
                               <>
-                                <Link className="icon-btn" to={`/assets/${asset.id}/edit`} title="Edit asset" aria-label={`Edit ${asset.asset_name}`}>
+                                <Link className="icon-btn" to={`/assets/${asset.id}/edit`} title="Edit Asset" aria-label={`Edit ${asset.asset_name}`} data-tooltip="Edit Asset">
                                   <Edit className="h-4 w-4" aria-hidden="true" />
                                 </Link>
-                                <button type="button" className="icon-btn" onClick={() => setDeleteTarget(asset)} title="Delete asset" aria-label={`Delete ${asset.asset_name}`}>
+                                <button type="button" className="icon-btn" onClick={() => setDeleteTarget(asset)} title="Delete Asset" aria-label={`Delete ${asset.asset_name}`} data-tooltip="Delete Asset">
                                   <Trash2 className="h-4 w-4" aria-hidden="true" />
                                 </button>
                               </>

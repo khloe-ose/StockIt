@@ -144,11 +144,9 @@ export default function AppLayout() {
             </button>
             <div>
               <p className="text-sm font-bold text-slate-950">StockIt Workspace</p>
-              <p className="hidden text-xs text-slate-500 sm:block">
-                {canManageInventory(user.role)
-                  ? 'Manage assets, requests, locations, and categories'
-                  : 'Find available assets and track your requests'}
-              </p>
+              {!canManageInventory(user.role) && (
+                <p className="hidden text-xs text-slate-500 sm:block">Find available assets and track your requests</p>
+              )}
             </div>
           </div>
           <div className="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600">

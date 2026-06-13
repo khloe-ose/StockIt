@@ -1,10 +1,10 @@
 USE stockit;
 
 INSERT INTO users (name, email, password, role, status) VALUES
-('Avery Santos', 'admin@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Admin', 'Active'),
-('Mika Reyes', 'manager@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Inventory Manager', 'Active'),
-('Jordan Lee', 'staff@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Staff', 'Active'),
-('Rina Cruz', 'rina.staff@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Staff', 'Active');
+('Khloe Oseña', 'admin@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Admin', 'Active'),
+('Doug Oseña', 'manager@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Inventory Manager', 'Active'),
+('Peach Oseña', 'staff@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Staff', 'Active'),
+('Winnie Oseña', 'rina.staff@stockit.local', '$2a$10$5BwxeEV6YERxH6UdPS1e1uzji6ogJvhH.pa0.HYgd4Q6LgEUb2lHG', 'Staff', 'Active');
 
 INSERT INTO categories (name, description) VALUES
 ('Laptops', 'Portable computers assigned to staff, labs, and events.'),

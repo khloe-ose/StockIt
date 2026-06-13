@@ -40,7 +40,7 @@ export default function Login() {
     <main className="grid min-h-screen bg-white lg:grid-cols-[1fr_0.9fr]">
       <section className="flex items-center justify-center px-4 py-10 sm:px-6">
         <div className="w-full max-w-md">
-          <div className="mb-8 flex items-center gap-3">
+          <div className="mb-8 flex items-center gap-3 lg:hidden">
             <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-brand-600 text-white shadow-sm">
               <Boxes className="h-6 w-6" aria-hidden="true" />
             </div>
@@ -51,9 +51,7 @@ export default function Login() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-brand-600">Secure access</p>
-            <h1 className="mt-2 text-3xl font-bold tracking-normal text-slate-950">Sign in to manage inventory</h1>
-            <p className="mt-2 text-sm text-slate-500">Use your assigned account to manage assets, requests, reports, and audit history.</p>
+            <h1 className="text-3xl font-bold tracking-normal text-slate-950">Sign in to manage inventory</h1>
           </div>
 
           <form className="mt-8 space-y-5" onSubmit={submit}>
@@ -111,22 +109,18 @@ export default function Login() {
         </div>
       </section>
 
-      <section className="hidden border-l border-red-100 bg-brand-700 p-10 text-white lg:flex lg:flex-col lg:justify-between">
-        <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-red-100">Portfolio-ready business system</p>
-          <h2 className="mt-4 max-w-xl text-4xl font-black leading-tight tracking-normal">Track office assets from request to return with clean audit visibility.</h2>
-        </div>
-        <div className="grid gap-4">
-          {[
-            ['Role-based control', 'Admin, Inventory Manager, and Staff workflows stay separated.'],
-            ['QR asset identity', 'Each asset can carry a scannable record linked to its details page.'],
-            ['Operational reports', 'Dashboard cards, charts, overdue alerts, and audit logs support reviews.'],
-          ].map(([title, description]) => (
-            <div key={title} className="rounded-lg border border-white/20 bg-white/10 p-4 backdrop-blur">
-              <p className="font-bold">{title}</p>
-              <p className="mt-1 text-sm text-red-50">{description}</p>
+      <section className="hidden border-l border-red-100 bg-brand-700 p-10 text-white lg:flex lg:flex-col lg:items-center lg:justify-center">
+        <div className="flex max-w-xl flex-col items-center text-center">
+          <div className="flex flex-col items-center gap-3">
+            <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-white text-brand-700 shadow-sm">
+              <Boxes className="h-7 w-7" aria-hidden="true" />
             </div>
-          ))}
+            <div>
+              <p className="text-3xl font-black tracking-normal text-white">StockIt</p>
+              <p className="text-sm font-medium text-red-100">Inventory & Asset Management</p>
+            </div>
+          </div>
+          <h2 className="mt-8 max-w-xl text-center text-4xl font-black leading-tight tracking-normal">Track office assets from request to return with clean audit visibility.</h2>
         </div>
       </section>
     </main>

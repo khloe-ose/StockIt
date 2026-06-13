@@ -6,7 +6,7 @@ import { authenticate, authorize } from '../middleware/auth.js';
 import { validate } from '../middleware/validate.js';
 import { asyncHandler } from '../utils/asyncHandler.js';
 import { createAuditLog } from '../utils/audit.js';
-import { generateAssetQr } from '../utils/qr.js';
+import { ensureAssetQr, saveAssetQr } from '../utils/qr.js';
 
 const router = express.Router();
 const assetStatuses = ['Available', 'Borrowed', 'Under Maintenance', 'Retired'];
@@ -73,6 +73,7 @@ router.get(
       return res.status(404).json({ message: 'Asset not found.' });
     }
 
+    const asset = await ensureAssetQr(rows[0]);
     const activeRequests = await query(
       `SELECT br.*, users.name AS requested_by_name
        FROM borrow_requests br
@@ -82,7 +83,7 @@ router.get(
       [req.params.id],
     );
 
-    return res.json({ ...rows[0], active_requests: activeRequests });
+    return res.json({ ...asset, active_requests: activeRequests });
   }),
 );
 
@@ -117,8 +118,7 @@ router.post(
     );
 
     const [createdAsset] = await query('SELECT * FROM assets WHERE id = ?', [result.insertId]);
-    const qrCode = await generateAssetQr(createdAsset);
-    await query('UPDATE assets SET qr_code = ? WHERE id = ?', [qrCode, createdAsset.id]);
+    await saveAssetQr(createdAsset);
 
     await createAuditLog({
       req,
@@ -172,8 +172,7 @@ router.put(
     );
 
     const [updatedAsset] = await query('SELECT * FROM assets WHERE id = ?', [id]);
-    const qrCode = await generateAssetQr(updatedAsset);
-    await query('UPDATE assets SET qr_code = ? WHERE id = ?', [qrCode, id]);
+    await saveAssetQr(updatedAsset);
 
     await createAuditLog({
       req,

@@ -130,8 +130,9 @@ export default function BorrowRequests() {
                                 className="icon-btn"
                                 onClick={() => runAction(request.id, 'approve', 'Borrow request approved.')}
                                 disabled={workingId === request.id}
-                                title="Approve request"
+                                title="Approve Request"
                                 aria-label="Approve request"
+                                data-tooltip="Approve Request"
                               >
                                 <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                               </button>
@@ -140,8 +141,9 @@ export default function BorrowRequests() {
                                 className="icon-btn"
                                 onClick={() => runAction(request.id, 'reject', 'Borrow request rejected.')}
                                 disabled={workingId === request.id}
-                                title="Reject request"
+                                title="Reject Request"
                                 aria-label="Reject request"
+                                data-tooltip="Reject Request"
                               >
                                 <XCircle className="h-4 w-4" aria-hidden="true" />
                               </button>

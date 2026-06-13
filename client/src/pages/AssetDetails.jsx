@@ -147,7 +147,7 @@ export default function AssetDetails() {
             {asset.qr_code ? (
               <img className="mx-auto h-64 w-64 rounded-lg border border-slate-200 bg-white p-3" src={asset.qr_code} alt={`QR code for ${asset.asset_name}`} />
             ) : (
-              <EmptyState title="No QR code" message="Save this asset once to generate a QR image." />
+              <EmptyState title="QR code unavailable" message="Refresh this asset or update it to retry QR generation." />
             )}
             <p className="mt-4 text-sm text-slate-500">The QR payload includes the StockIt asset ID, tag, name, and detail page URL.</p>
           </aside>

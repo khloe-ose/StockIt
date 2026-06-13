@@ -173,10 +173,10 @@ export default function Locations() {
                       <td className="px-5 py-4 font-semibold text-slate-700">{location.asset_count || 0}</td>
                       <td className="px-5 py-4">
                         <div className="flex justify-end gap-2">
-                          <button type="button" className="icon-btn" onClick={() => startEdit(location)} title="Edit location" aria-label={`Edit ${location.name}`}>
+                          <button type="button" className="icon-btn" onClick={() => startEdit(location)} title="Edit Location" aria-label={`Edit ${location.name}`} data-tooltip="Edit Location">
                             <Edit className="h-4 w-4" aria-hidden="true" />
                           </button>
-                          <button type="button" className="icon-btn" onClick={() => setDeleteTarget(location)} title="Delete location" aria-label={`Delete ${location.name}`}>
+                          <button type="button" className="icon-btn" onClick={() => setDeleteTarget(location)} title="Delete Location" aria-label={`Delete ${location.name}`} data-tooltip="Delete Location">
                             <Trash2 className="h-4 w-4" aria-hidden="true" />
                           </button>
                         </div>

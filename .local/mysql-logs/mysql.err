@@ -1,0 +1,10 @@
+2026-06-13T13:22:36.063710Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-06-13T13:22:36.199720Z 0 [System] [MY-010116] [Server] /opt/homebrew/Cellar/mysql/9.6.0_3/bin/mysqld (mysqld 9.6.0) starting as process 2364
+2026-06-13T13:22:36.199726Z 0 [System] [MY-015590] [Server] MySQL Server has access to 10 logical CPUs.
+2026-06-13T13:22:36.199731Z 0 [System] [MY-015590] [Server] MySQL Server has access to 17179869184 bytes of physical memory.
+2026-06-13T13:22:36.202027Z 0 [Warning] [MY-010159] [Server] Setting lower_case_table_names=2 because file system for /Users/admin/Downloads/StockIt/.local/mysql-data/ is case insensitive
+2026-06-13T13:22:36.205729Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-06-13T13:22:36.238862Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-06-13T13:22:36.343984Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-06-13T13:22:36.343999Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-06-13T13:22:36.348821Z 0 [System] [MY-010931] [Server] /opt/homebrew/Cellar/mysql/9.6.0_3/bin/mysqld: ready for connections. Version: '9.6.0'  socket: '/Users/admin/Downloads/StockIt/.local/mysql-run/mysql.sock'  port: 3307  Homebrew.

@@ -153,10 +153,10 @@ export default function Categories() {
                       <td className="px-5 py-4 font-semibold text-slate-700">{category.asset_count || 0}</td>
                       <td className="px-5 py-4">
                         <div className="flex justify-end gap-2">
-                          <button type="button" className="icon-btn" onClick={() => startEdit(category)} title="Edit category" aria-label={`Edit ${category.name}`}>
+                          <button type="button" className="icon-btn" onClick={() => startEdit(category)} title="Edit Category" aria-label={`Edit ${category.name}`} data-tooltip="Edit Category">
                             <Edit className="h-4 w-4" aria-hidden="true" />
                           </button>
-                          <button type="button" className="icon-btn" onClick={() => setDeleteTarget(category)} title="Delete category" aria-label={`Delete ${category.name}`}>
+                          <button type="button" className="icon-btn" onClick={() => setDeleteTarget(category)} title="Delete Category" aria-label={`Delete ${category.name}`} data-tooltip="Delete Category">
                             <Trash2 className="h-4 w-4" aria-hidden="true" />
                           </button>
                         </div>
