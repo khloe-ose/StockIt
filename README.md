@@ -256,12 +256,3 @@ VITE_API_URL=https://your-backend-domain.com/api
 5. Set `JWT_SECRET` and `CLIENT_URL`.
 6. Run the schema and seed SQL through Railway's database console or a local MySQL client.
 
-## Future Improvements
-
-- Add barcode scanner camera support on mobile
-- Add asset images and document attachments
-- Add email notifications for approvals and overdue returns
-- Add exportable PDF reports
-- Add per-item stock deductions for multi-quantity assets
-- Add soft deletes and archive views
-- Add test coverage with Vitest, React Testing Library, and Supertest
